@@ -5,7 +5,7 @@
 [![PHP](https://img.shields.io/badge/PHP-8.3-blue?logo=php)](https://www.php.net/)
 [![Node](https://img.shields.io/badge/Node.js-18-green?logo=node.js)](https://nodejs.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Build Status](https://img.shields.io/github/actions/workflow/status/your-username/teamtasks/ci.yml?branch=main)](https://github.com/your-username/teamtasks/actions)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/maryamsohail32/TeamTasks/ci.yml?branch=main)](https://github.com/maryamsohail32/TeamTasks/actions)
 
 A collaborative task management web application built with **Laravel 11**.  
 Teams can be created, members invited, and tasks tracked across a **Kanban-style board** with role-based access and a modern UI.
@@ -48,8 +48,8 @@ Teams can be created, members invited, and tasks tracked across a **Kanban-style
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/teamtasks.git
-   cd teamtasks
+   git clone https://github.com/maryamsohail32/TeamTasks.git
+   cd TeamTasks
    ```
 
 2. **Install PHP dependencies**
