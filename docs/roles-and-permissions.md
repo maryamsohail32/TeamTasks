@@ -14,3 +14,10 @@ When adding a feature, check:
 4. Does a member see only work they are allowed to see?
 
 Update this file in the same change whenever a role boundary changes.
+
+## Denied-access scenarios to verify
+
+- A Member opening another member's task URL directly is refused by the server, not just missing a link to it.
+- A Member submitting a status change for a task assigned to someone else is rejected and the task is unchanged.
+- A Manager cannot promote their own account or manage users; only an Admin can.
+- After a role is downgraded, previously open pages no longer grant the old role's actions on submit.
