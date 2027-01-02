@@ -28,7 +28,7 @@ final class TaskPriority
     /** Lower numbers sort first: high, medium, low, then anything unknown. */
     public static function rank(?string $priority): int
     {
-        return match (strtolower((string) $priority)) {
+        return match (strtolower(trim((string) $priority))) {
             'high' => 0,
             'medium' => 1,
             'low' => 2,
